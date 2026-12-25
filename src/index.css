@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #faf8f4;
+    color: #24211d;
+  }
+
+  body {
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 400;
+  }
+
+  :focus-visible {
+    outline: 2px solid #a88753;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-luxury {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-3 font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-champagne-600;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply inline-block h-px w-6 bg-champagne-400;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-champagne-500 px-7 py-3.5 text-[12px] font-medium uppercase tracking-[0.16em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-champagne-600 hover:shadow-gold;
+  }
+
+  .btn-ivory-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-champagne-300 bg-white/80 px-7 py-3.5 text-[12px] font-medium uppercase tracking-[0.16em] text-stone-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-champagne-500 hover:bg-champagne-50 hover:text-champagne-700;
+  }
+
+  .btn-ghost-link {
+    @apply inline-flex items-center gap-2 border-b border-champagne-300 pb-1 text-[12px] font-semibold uppercase tracking-[0.16em] text-champagne-700 transition-all duration-300 hover:gap-3 hover:border-champagne-600 hover:text-stone-ink;
+  }
+
+  .card-luxury {
+    @apply rounded-2xl border border-stone-line/80 bg-white shadow-card transition-all duration-500 hover:border-champagne-300/80 hover:shadow-luxury;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-up,
+  .animate-slow-scale {
+    animation: none !important;
+  }
+}
