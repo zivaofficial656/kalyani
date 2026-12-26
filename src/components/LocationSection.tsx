@@ -87,7 +87,7 @@ export function LocationSection({ compact = false }: LocationSectionProps) {
             <div className="overflow-hidden rounded-3xl border border-champagne-200 bg-ivory shadow-card">
               <div className="aspect-[16/10] overflow-hidden">
                 <img
-                  src="/images/k1.webp"
+                  src="/images/couple-massage-room-buddha-ballari.webp"
                   alt="Twin therapy suite prepared with calm ambient lighting at Kalyani Spa Latur, Maharashtra"
                   loading="lazy"
                   decoding="async"

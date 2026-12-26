@@ -108,7 +108,7 @@ export function HomePage() {
               <div className="relative overflow-hidden rounded-[26px] border border-champagne-200/80 bg-ivory-warm shadow-luxury">
                 <div className="aspect-[4/3]">
                   <img
-                    src="/images/k17.webp"
+                    src="/images/luxury-spa-interior-ballari.webp"
                     alt="Arched-window twin massage suite with warm wall sconces and robes at Kalyani Spa in Latur, Maharashtra"
                     fetchPriority="high"
                     className="h-full w-full animate-slow-scale object-cover"
@@ -138,7 +138,7 @@ export function HomePage() {
                 <div className="overflow-hidden rounded-2xl border border-champagne-200/80 bg-ivory-warm shadow-card">
                   <div className="aspect-[4/3]">
                     <img
-                      src="/images/k14.webp"
+                      src="/images/rose-petal-wellness-decor-ballari.webp"
                       alt="Two brass urli bowls with fresh rose petals beside greenery and river pebbles at Kalyani Spa Latur"
                       loading="lazy"
                       decoding="async"

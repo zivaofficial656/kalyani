@@ -20,7 +20,7 @@ export interface Testimonial {
 export const siteConfig = {
   businessName: 'Kalyani Spa',
   tagline: 'Relax • Rejuvenate • Renew',
-  logoSrc: '/images/Kalyani Spa Lotus Logo.png',
+  logoSrc: '/images/kalyani-spa-lotus-logo.png',
   logoAlt: 'Kalyani Spa official lotus logo',
   siteUrl: 'https://kalyanispa.in', // Update with your live custom domain
 

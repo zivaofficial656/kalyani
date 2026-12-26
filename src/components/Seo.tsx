@@ -28,7 +28,7 @@ export function Seo({
   title,
   description,
   canonicalPath,
-  ogImage = '/images/k17.webp',
+  ogImage = '/images/luxury-spa-interior-ballari.webp',
   structuredData,
 }: SeoProps) {
   useEffect(() => {

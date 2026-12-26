@@ -18,7 +18,7 @@ export interface SpaService {
 }
 
 /**
- * Every service uses a unique real spa photo from public/images/k1.webp – k18.webp,
+ * Every service uses a unique real spa photo from public/images/,
  * matched carefully to its visual content with descriptive Latur SEO ALT text.
  */
 export const spaServices: SpaService[] = [
@@ -27,7 +27,7 @@ export const spaServices: SpaService[] = [
     name: 'Full Body Massage',
     shortTitle: 'Full Body Massage',
     category: 'Massage Therapy',
-    image: '/images/k4.webp',
+    image: '/images/luxury-wood-massage-room-ballari.webp',
     imageAlt:
       'Warm wood-paneled private twin massage room prepared with fresh towels and oil dispensers for full body massage at Kalyani Spa Latur',
     shortDescription:
@@ -61,7 +61,7 @@ export const spaServices: SpaService[] = [
     name: 'Aromatherapy Massage',
     shortTitle: 'Aromatherapy',
     category: 'Massage Therapy',
-    image: '/images/k16.webp',
+    image: '/images/aromatherapy-oil-relax-stones-ballari.webp',
     imageAlt:
       'Amber essential oil bottles beside smooth warm black massage stones engraved Body and Relax at Kalyani Spa Latur',
     shortDescription:
@@ -95,7 +95,7 @@ export const spaServices: SpaService[] = [
     name: 'Swedish Massage',
     shortTitle: 'Swedish Massage',
     category: 'Massage Therapy',
-    image: '/images/k11.webp',
+    image: '/images/relaxing-spa-bed-swan-towel-ballari.webp',
     imageAlt:
       'Freshly folded white swan towel on massage bed with soft warm ambient light at Kalyani Spa Latur',
     shortDescription:
@@ -129,7 +129,7 @@ export const spaServices: SpaService[] = [
     name: 'Deep Tissue Massage',
     shortTitle: 'Deep Tissue Massage',
     category: 'Massage Therapy',
-    image: '/images/k15.webp',
+    image: '/images/arched-window-treatment-suite-ballari.webp',
     imageAlt:
       'Spacious arched-window twin treatment suite with bathrobes and clean linens for deep tissue massage at Kalyani Spa Latur',
     shortDescription:
@@ -163,7 +163,7 @@ export const spaServices: SpaService[] = [
     name: 'Thai & Foot Spa Therapy',
     shortTitle: 'Thai & Foot Spa',
     category: 'Holistic & Couples',
-    image: '/images/k18.webp',
+    image: '/images/foot-spa-relaxation-chairs-ballari.webp',
     imageAlt:
       'Twin leather foot spa and pedicure recliner chairs beneath serene Buddha artwork at Kalyani Spa Latur',
     shortDescription:
@@ -196,7 +196,7 @@ export const spaServices: SpaService[] = [
     name: 'Body Scrub & Bath Ritual',
     shortTitle: 'Body Scrub',
     category: 'Skin & Body',
-    image: '/images/k10.webp',
+    image: '/images/hydrotherapy-bath-chamber-ballari.webp',
     imageAlt:
       'Private twin hydrotherapy and bath ritual chamber with golden arched alcoves and marble tiling at Kalyani Spa Latur',
     shortDescription:
@@ -230,7 +230,7 @@ export const spaServices: SpaService[] = [
     name: 'Facial Treatment',
     shortTitle: 'Facial Treatment',
     category: 'Skin & Body',
-    image: '/images/k9.webp',
+    image: '/images/facial-treatment-spa-room-ballari.webp',
     imageAlt:
       'Private treatment suite featuring twin therapy beds, facial steamer, and warm gold wall framing at Kalyani Spa Latur',
     shortDescription:
@@ -264,7 +264,7 @@ export const spaServices: SpaService[] = [
     name: 'Couple Spa Packages',
     shortTitle: 'Couple Spa',
     category: 'Holistic & Couples',
-    image: '/images/k1.webp',
+    image: '/images/couple-massage-room-buddha-ballari.webp',
     imageAlt:
       'Twin couple spa suite with warm lighting, serene Buddha wall art, and neatly dressed massage beds at Kalyani Spa Latur',
     shortDescription:
@@ -297,7 +297,7 @@ export const spaServices: SpaService[] = [
     name: 'Relaxation Therapy',
     shortTitle: 'Relaxation Therapy',
     category: 'Holistic & Couples',
-    image: '/images/k14.webp',
+    image: '/images/rose-petal-wellness-decor-ballari.webp',
     imageAlt:
       'Two brass urli bowls filled with fresh rose petals beside green foliage and river pebbles at Kalyani Spa Latur',
     shortDescription:

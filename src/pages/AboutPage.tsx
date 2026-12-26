@@ -78,7 +78,7 @@ export function AboutPage() {
               <div className="overflow-hidden rounded-2xl border border-champagne-200 bg-ivory-warm shadow-luxury">
                 <div className="aspect-[4/3]">
                   <img
-                    src="/images/k11.webp"
+                    src="/images/relaxing-spa-bed-swan-towel-ballari.webp"
                     alt="Sculpted white swan towel resting on treatment bed in warm light at Kalyani Spa Latur"
                     loading="lazy"
                     className="h-full w-full object-cover"
