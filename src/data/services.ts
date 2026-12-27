@@ -19,7 +19,7 @@ export interface SpaService {
 
 /**
  * Every service uses a unique real spa photo from public/images/,
- * matched carefully to its visual content with descriptive Latur SEO ALT text.
+ * matched carefully to its visual content with descriptive Ballari SEO ALT text.
  */
 export const spaServices: SpaService[] = [
   {
@@ -29,16 +29,16 @@ export const spaServices: SpaService[] = [
     category: 'Massage Therapy',
     image: '/images/luxury-wood-massage-room-ballari.webp',
     imageAlt:
-      'Warm wood-paneled private twin massage room prepared with fresh towels and oil dispensers for full body massage at Kalyani Spa Latur',
+      'Warm wood-paneled private twin massage room prepared with fresh towels and oil dispensers for full body massage at Kalyani Spa Ballari',
     shortDescription:
       'Unhurried head-to-toe bodywork crafted with gentle rhythmic strokes and warm oils to release fatigue and restore balance.',
     overview:
-      'Our signature Full Body Massage at Kalyani Spa in Latur invites your body into deep ease. Tailored pressure flows seamlessly across the back, shoulders, arms, and legs to quiet muscular tension, nourish the skin, and leave you feeling rested and grounded.',
+      'Our signature Full Body Massage at Kalyani Spa in Ballari invites your body into deep ease. Tailored pressure flows seamlessly across the back, shoulders, arms, and legs to quiet muscular tension, nourish the skin, and leave you feeling rested and grounded.',
     benefits: [
       'Helps relieve everyday muscle stiffness and physical fatigue',
       'Supports healthy circulation and natural relaxation response',
       'Tailored pressure from gentle calming strokes to firmer focus',
-      'Performed inside a calm, private treatment suite in Latur',
+      'Performed inside a calm, private treatment suite in Ballari',
     ],
     experienceSteps: [
       'Brief welcome consultation to understand your comfort areas and pressure preference',
@@ -47,13 +47,13 @@ export const spaServices: SpaService[] = [
       'Quiet unhurried finish so you return to your day feeling refreshed',
     ],
     idealFor: [
-      'Busy professionals seeking restorative body massage in Latur',
+      'Busy professionals seeking restorative body massage in Ballari',
       'Guests experiencing travel or work-related stiffness',
       'First-time spa visitors looking for complete head-to-toe calm',
     ],
-    seoTitle: 'Full Body Massage in Latur | Kalyani Spa',
+    seoTitle: 'Full Body Massage in Ballari | Kalyani Spa',
     seoDescription:
-      'Experience a calm, personalized full body massage at Kalyani Spa in Latur, Maharashtra. Relieve everyday tension in a serene luxury wellness centre.',
+      'Experience a calm, personalized full body massage at Kalyani Spa in Ballari, Karnataka. Relieve everyday tension in a serene luxury wellness centre.',
     popular: true,
   },
   {
@@ -63,11 +63,11 @@ export const spaServices: SpaService[] = [
     category: 'Massage Therapy',
     image: '/images/aromatherapy-oil-relax-stones-ballari.webp',
     imageAlt:
-      'Amber essential oil bottles beside smooth warm black massage stones engraved Body and Relax at Kalyani Spa Latur',
+      'Amber essential oil bottles beside smooth warm black massage stones engraved Body and Relax at Kalyani Spa Ballari',
     shortDescription:
       'Fragrant essential oil blends paired with soothing rhythmic touch to calm the senses and invite deep mental clarity.',
     overview:
-      'Aromatherapy at Kalyani Spa unites calming fragrant oils with fluid, restorative massage strokes. Designed as an unhurried sensory retreat at our wellness centre in Latur, each session gently eases stress while enveloping you in subtle, natural warmth.',
+      'Aromatherapy at Kalyani Spa unites calming fragrant oils with fluid, restorative massage strokes. Designed as an unhurried sensory retreat at our wellness centre in Ballari, each session gently eases stress while enveloping you in subtle, natural warmth.',
     benefits: [
       'Encourages emotional calm and quiet mental clarity',
       'Nourishes dry, tired skin with delicate oils',
@@ -81,13 +81,13 @@ export const spaServices: SpaService[] = [
       'Warm linen finish leaving skin soft and delicately refreshed',
     ],
     idealFor: [
-      'Guests seeking stress relief at a luxury spa in Latur',
+      'Guests seeking stress relief at a luxury spa in Ballari',
       'Sensory-focused self-care and quiet weekend unwinding',
       'Lighter-pressure lovers who enjoy soothing aromatic warmth',
     ],
-    seoTitle: 'Aromatherapy Massage in Latur | Kalyani Spa',
+    seoTitle: 'Aromatherapy Massage in Ballari | Kalyani Spa',
     seoDescription:
-      'Unwind with soothing aromatherapy massage at Kalyani Spa in Latur, Maharashtra. Enquire via call or WhatsApp for appointments.',
+      'Unwind with soothing aromatherapy massage at Kalyani Spa in Ballari, Karnataka. Enquire via call or WhatsApp for appointments.',
     popular: true,
   },
   {
@@ -97,11 +97,11 @@ export const spaServices: SpaService[] = [
     category: 'Massage Therapy',
     image: '/images/relaxing-spa-bed-swan-towel-ballari.webp',
     imageAlt:
-      'Freshly folded white swan towel on massage bed with soft warm ambient light at Kalyani Spa Latur',
+      'Freshly folded white swan towel on massage bed with soft warm ambient light at Kalyani Spa Ballari',
     shortDescription:
       'Classic long gliding strokes and balanced kneading designed to gently unwind tight muscles and enhance overall ease.',
     overview:
-      'Rooted in timeless bodywork principles, Swedish Massage is one of the most cherished treatments at our massage centre in Latur. Long, flowing strokes and soft circular movements ease surface tension, promote supple movement, and restore serene comfort.',
+      'Rooted in timeless bodywork principles, Swedish Massage is one of the most cherished treatments at our massage centre in Ballari. Long, flowing strokes and soft circular movements ease surface tension, promote supple movement, and restore serene comfort.',
     benefits: [
       'Promotes gentle relaxation throughout the entire body',
       'Supports joint ease and everyday flexibility',
@@ -115,13 +115,13 @@ export const spaServices: SpaService[] = [
       'Calm concluding shoulder and neck release',
     ],
     idealFor: [
-      'First-time guests searching for the best spa in Latur',
+      'First-time guests searching for the best spa in Ballari',
       'Regular monthly relaxation and self-care routines',
       'Anyone seeking smooth, balanced massage pressure',
     ],
-    seoTitle: 'Swedish Massage in Latur | Kalyani Spa',
+    seoTitle: 'Swedish Massage in Ballari | Kalyani Spa',
     seoDescription:
-      'Enjoy a serene classic Swedish massage at Kalyani Spa, a premier massage centre in Latur, Maharashtra.',
+      'Enjoy a serene classic Swedish massage at Kalyani Spa, a premier massage centre in Ballari, Karnataka.',
     popular: true,
   },
   {
@@ -131,7 +131,7 @@ export const spaServices: SpaService[] = [
     category: 'Massage Therapy',
     image: '/images/arched-window-treatment-suite-ballari.webp',
     imageAlt:
-      'Spacious arched-window twin treatment suite with bathrobes and clean linens for deep tissue massage at Kalyani Spa Latur',
+      'Spacious arched-window twin treatment suite with bathrobes and clean linens for deep tissue massage at Kalyani Spa Ballari',
     shortDescription:
       'Focused, slow pressure targeting deeper muscular layers to address persistent knots, neck stiffness, and postural strain.',
     overview:
@@ -153,9 +153,9 @@ export const spaServices: SpaService[] = [
       'Active individuals looking for restorative recovery bodywork',
       'Guests preferring firmer, deliberate massage techniques',
     ],
-    seoTitle: 'Deep Tissue Massage in Latur | Kalyani Spa',
+    seoTitle: 'Deep Tissue Massage in Ballari | Kalyani Spa',
     seoDescription:
-      'Relieve persistent muscle tension and stiffness with focused deep tissue massage at Kalyani Spa in Latur, Maharashtra.',
+      'Relieve persistent muscle tension and stiffness with focused deep tissue massage at Kalyani Spa in Ballari, Karnataka.',
     popular: true,
   },
   {
@@ -165,7 +165,7 @@ export const spaServices: SpaService[] = [
     category: 'Holistic & Couples',
     image: '/images/foot-spa-relaxation-chairs-ballari.webp',
     imageAlt:
-      'Twin leather foot spa and pedicure recliner chairs beneath serene Buddha artwork at Kalyani Spa Latur',
+      'Twin leather foot spa and pedicure recliner chairs beneath serene Buddha artwork at Kalyani Spa Ballari',
     shortDescription:
       'A grounding restorative therapy combining mindful acupressure, gentle stretching, and soothing foot-spa comfort.',
     overview:
@@ -174,7 +174,7 @@ export const spaServices: SpaService[] = [
       'Encourages natural flexibility and light, rested legs',
       'Awakens steady, balanced energy after long days on your feet',
       'Mindful rhythmic pacing calms both breath and posture',
-      'Comforting holistic wellness session in Latur',
+      'Comforting holistic wellness session in Ballari',
     ],
     experienceSteps: [
       'Brief check-in regarding comfort and areas of fatigue',
@@ -185,11 +185,11 @@ export const spaServices: SpaService[] = [
     idealFor: [
       'Travelers and professionals seeking better leg and back comfort',
       'Guests who enjoy grounding holistic pressure work',
-      'Wellness visitors exploring traditional therapies in Latur',
+      'Wellness visitors exploring traditional therapies in Ballari',
     ],
-    seoTitle: 'Thai & Foot Spa Massage in Latur | Kalyani Spa',
+    seoTitle: 'Thai & Foot Spa Massage in Ballari | Kalyani Spa',
     seoDescription:
-      'Discover soothing Thai and foot spa massage therapy at Kalyani Spa wellness centre in Latur, Maharashtra.',
+      'Discover soothing Thai and foot spa massage therapy at Kalyani Spa wellness centre in Ballari, Karnataka.',
   },
   {
     slug: 'body-scrub',
@@ -198,11 +198,11 @@ export const spaServices: SpaService[] = [
     category: 'Skin & Body',
     image: '/images/hydrotherapy-bath-chamber-ballari.webp',
     imageAlt:
-      'Private twin hydrotherapy and bath ritual chamber with golden arched alcoves and marble tiling at Kalyani Spa Latur',
+      'Private twin hydrotherapy and bath ritual chamber with golden arched alcoves and marble tiling at Kalyani Spa Ballari',
     shortDescription:
       'Gentle full-body exfoliation paired with serene bathing facilities to lift dullness and reveal velvety-soft skin.',
     overview:
-      'Our Body Scrub ritual refreshes tired skin through careful, soothing exfoliation inside our dedicated bath suite in Latur. Dull surface texture is gently polished away to reveal smoother, refreshed skin that pairs beautifully with any massage.',
+      'Our Body Scrub ritual refreshes tired skin through careful, soothing exfoliation inside our dedicated bath suite in Ballari. Dull surface texture is gently polished away to reveal smoother, refreshed skin that pairs beautifully with any massage.',
     benefits: [
       'Gently buffs away dry, dull surface skin for smoother texture',
       'Leaves skin luminous, soft, and primed for hydration',
@@ -220,9 +220,9 @@ export const spaServices: SpaService[] = [
       'Dry or fatigued skin needing smooth revitalization',
       'Pairing seamlessly with Swedish or Aromatherapy Massage',
     ],
-    seoTitle: 'Body Scrub Treatment in Latur | Kalyani Spa',
+    seoTitle: 'Body Scrub Treatment in Ballari | Kalyani Spa',
     seoDescription:
-      'Refresh dull skin with a gentle luxury body scrub and bath ritual at Kalyani Spa in Latur, Maharashtra.',
+      'Refresh dull skin with a gentle luxury body scrub and bath ritual at Kalyani Spa in Ballari, Karnataka.',
     popular: true,
   },
   {
@@ -232,7 +232,7 @@ export const spaServices: SpaService[] = [
     category: 'Skin & Body',
     image: '/images/facial-treatment-spa-room-ballari.webp',
     imageAlt:
-      'Private treatment suite featuring twin therapy beds, facial steamer, and warm gold wall framing at Kalyani Spa Latur',
+      'Private treatment suite featuring twin therapy beds, facial steamer, and warm gold wall framing at Kalyani Spa Ballari',
     shortDescription:
       'Calm, hydrating facial care designed to cleanse gently, soften facial tension, and revive your natural healthy radiance.',
     overview:
@@ -254,9 +254,9 @@ export const spaServices: SpaService[] = [
       'Special celebrations and calm self-care afternoons',
       'Guests pairing facial renewal with body relaxation therapies',
     ],
-    seoTitle: 'Facial Treatment in Latur | Kalyani Spa',
+    seoTitle: 'Facial Treatment in Ballari | Kalyani Spa',
     seoDescription:
-      'Restore natural skin radiance with a soothing facial treatment at Kalyani Spa, a serene wellness centre in Latur, Maharashtra.',
+      'Restore natural skin radiance with a soothing facial treatment at Kalyani Spa, a serene wellness centre in Ballari, Karnataka.',
     popular: true,
   },
   {
@@ -266,15 +266,15 @@ export const spaServices: SpaService[] = [
     category: 'Holistic & Couples',
     image: '/images/couple-massage-room-buddha-ballari.webp',
     imageAlt:
-      'Twin couple spa suite with warm lighting, serene Buddha wall art, and neatly dressed massage beds at Kalyani Spa Latur',
+      'Twin couple spa suite with warm lighting, serene Buddha wall art, and neatly dressed massage beds at Kalyani Spa Ballari',
     shortDescription:
-      'Shared moments of calm designed for two — enjoy side-by-side relaxation treatments in a tranquil twin suite.',
+      'Shared moments of calm designed for two â€” enjoy side-by-side relaxation treatments in a tranquil twin suite.',
     overview:
-      'Celebrate anniversaries, quiet weekends, or meaningful time together with our Couple Spa experience in Latur. Choose from relaxing massages, gentle body scrubs, or facial rituals coordinated side by side in our peaceful twin therapy room.',
+      'Celebrate anniversaries, quiet weekends, or meaningful time together with our Couple Spa experience in Ballari. Choose from relaxing massages, gentle body scrubs, or facial rituals coordinated side by side in our peaceful twin therapy room.',
     benefits: [
       'Coordinated side-by-side wellness rituals for two guests',
       'Private, peaceful ambience tailored for calm connection',
-      'Flexible ritual combinations based on each guest’s preference',
+      'Flexible ritual combinations based on each guestâ€™s preference',
       'Simple advance booking via Call or WhatsApp',
     ],
     experienceSteps: [
@@ -285,12 +285,12 @@ export const spaServices: SpaService[] = [
     ],
     idealFor: [
       'Anniversaries, birthdays, and thoughtful shared gifts',
-      'Couples seeking calm quality time at a luxury spa in Latur',
+      'Couples seeking calm quality time at a luxury spa in Ballari',
       'Weekend retreats away from daily schedules',
     ],
-    seoTitle: 'Couple Spa in Latur | Kalyani Spa',
+    seoTitle: 'Couple Spa in Ballari | Kalyani Spa',
     seoDescription:
-      'Enjoy peaceful side-by-side couple spa rituals inside our twin suite at Kalyani Spa in Latur, Maharashtra.',
+      'Enjoy peaceful side-by-side couple spa rituals inside our twin suite at Kalyani Spa in Ballari, Karnataka.',
   },
   {
     slug: 'relaxation-therapy',
@@ -299,7 +299,7 @@ export const spaServices: SpaService[] = [
     category: 'Holistic & Couples',
     image: '/images/rose-petal-wellness-decor-ballari.webp',
     imageAlt:
-      'Two brass urli bowls filled with fresh rose petals beside green foliage and river pebbles at Kalyani Spa Latur',
+      'Two brass urli bowls filled with fresh rose petals beside green foliage and river pebbles at Kalyani Spa Ballari',
     shortDescription:
       'Gentle, unhurried restorative bodywork created for mental stillness, quiet breathing, and deep nervous-system rest.',
     overview:
@@ -308,7 +308,7 @@ export const spaServices: SpaService[] = [
       'Encourages deep mental calm and slower, steadier breathing',
       'Gentle comforting pace ideal for sensitive or fatigued guests',
       'Softens everyday tension around neck, temples, and shoulders',
-      'Creates restorative space at our Latur wellness centre',
+      'Creates restorative space at our Ballari wellness centre',
     ],
     experienceSteps: [
       'Calm arrival settle-in inside softly lit quiet surroundings',
@@ -319,11 +319,11 @@ export const spaServices: SpaService[] = [
     idealFor: [
       'High-stress weeks and mental overwhelm',
       'Guests who prefer ultra-gentle soothing touch',
-      'Anyone seeking serene wellness care in Latur, Maharashtra',
+      'Anyone seeking serene wellness care in Ballari, Karnataka',
     ],
-    seoTitle: 'Relaxation Therapy in Latur | Kalyani Spa',
+    seoTitle: 'Relaxation Therapy in Ballari | Kalyani Spa',
     seoDescription:
-      'Pause, breathe, and restore stillness with gentle relaxation therapy at Kalyani Spa wellness centre in Latur, Maharashtra.',
+      'Pause, breathe, and restore stillness with gentle relaxation therapy at Kalyani Spa wellness centre in Ballari, Karnataka.',
   },
 ];
 

@@ -36,8 +36,8 @@ export function AboutPage() {
   return (
     <>
       <Seo
-        title="About Kalyani Spa | Luxury Wellness Centre in Latur, Maharashtra"
-        description="Learn about Kalyani Spa in Latur, Maharashtra — our calm philosophy, hygiene standards, and commitment to restorative spa and massage care."
+        title="About Kalyani Spa Ballari | Luxury Wellness Centre in Ballari, Karnataka"
+        description="Learn about Kalyani Spa Massage Centre on Infantry Road, Ballari, Karnataka — our calm philosophy, hygiene standards, and commitment to restorative spa and massage care."
         canonicalPath="/about"
         structuredData={{
           '@context': 'https://schema.org',
@@ -79,7 +79,7 @@ export function AboutPage() {
                 <div className="aspect-[4/3]">
                   <img
                     src="/images/relaxing-spa-bed-swan-towel-ballari.webp"
-                    alt="Sculpted white swan towel resting on treatment bed in warm light at Kalyani Spa Latur"
+                    alt="Sculpted white swan towel resting on treatment bed in warm light at Kalyani Spa Ballari"
                     loading="lazy"
                     className="h-full w-full object-cover"
                   />
@@ -90,11 +90,11 @@ export function AboutPage() {
             <div className="lg:col-span-6">
               <p className="eyebrow">Our Philosophy</p>
               <h2 className="mt-4 font-serif text-4xl leading-tight text-stone-ink sm:text-5xl">
-                Meaningful rest in <em className="text-champagne-600">Latur</em>
+                Meaningful rest in <em className="text-champagne-600">Ballari</em>
               </h2>
               <p className="mt-5 text-sm leading-relaxed text-stone-body sm:text-[15px]">
                 The name <em>Kalyani</em> reflects grace, auspiciousness, and quiet well-being. We
-                bring that spirit into every detail of our wellness centre in Latur, Maharashtra —
+                bring that spirit into every detail of our wellness centre in Ballari, Karnataka —
                 from our calm arrival welcome to the unhurried pace of each treatment.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-stone-muted sm:text-[15px]">

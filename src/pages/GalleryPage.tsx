@@ -19,13 +19,13 @@ export function GalleryPage() {
   return (
     <>
       <Seo
-        title="Gallery & Spa Interiors | Kalyani Spa Latur, Maharashtra"
-        description="Explore real photos of private massage rooms, twin suites, Jacuzzi bath rooms, foot spa chairs, and calm interiors at Kalyani Spa in Latur, Maharashtra."
+        title="Gallery & Spa Interiors | Kalyani Spa Ballari, Karnataka"
+        description="Explore real photos of private massage rooms, twin suites, Jacuzzi bath rooms, foot spa chairs, and calm interiors at Kalyani Spa Massage Centre in Ballari, Karnataka."
         canonicalPath="/gallery"
         structuredData={{
           '@context': 'https://schema.org',
           '@type': 'ImageGallery',
-          name: 'Kalyani Spa Latur Gallery',
+          name: 'Kalyani Spa Ballari Gallery',
           url: `${siteConfig.siteUrl}/gallery`,
         }}
       />

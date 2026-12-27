@@ -18,7 +18,7 @@ export function ServiceDetailPage() {
           <h1 className="font-serif text-5xl text-stone-ink">Treatment Not Found</h1>
           <p className="mt-4 text-sm text-stone-muted">
             The treatment page you requested could not be found. Explore our full menu of spa
-            services in Latur below.
+            services in Ballari below.
           </p>
           <div className="mt-8">
             <Link to="/services" className="btn-gold">
@@ -46,13 +46,20 @@ export function ServiceDetailPage() {
       },
       provider: {
         '@type': 'DaySpa',
-        name: siteConfig.businessName,
+        name: siteConfig.officialName,
         telephone: siteConfig.contact.phoneHref,
         address: {
           '@type': 'PostalAddress',
+          streetAddress: siteConfig.location.schemaStreetAddress,
           addressLocality: siteConfig.location.city,
           addressRegion: siteConfig.location.state,
-          addressCountry: 'IN',
+          postalCode: siteConfig.location.postalCode,
+          addressCountry: siteConfig.location.countryCode,
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: siteConfig.location.geo.latitude,
+          longitude: siteConfig.location.geo.longitude,
         },
       },
     },

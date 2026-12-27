@@ -35,9 +35,9 @@ const whyChooseItems = [
   {
     number: '04',
     icon: MapPin,
-    title: 'Serving Latur, Maharashtra',
+        title: 'Serving Ballari, Karnataka',
     description:
-      'Easy appointment booking by direct phone call or WhatsApp for guests across Latur seeking genuine calm.',
+      'Conveniently located on Infantry Road in Indira Nagar, Ballari — easy to reach with direct Call and WhatsApp booking.',
   },
 ];
 
@@ -51,14 +51,14 @@ export function HomePage() {
     name: 'Kalyani Spa',
     url: `${siteConfig.siteUrl}/`,
     description:
-      'Luxury spa and wellness centre in Latur, Maharashtra offering body massage, aromatherapy, deep tissue massage, facials, and body scrubs.',
+      'Luxury spa and wellness centre in Ballari, Karnataka offering body massage, aromatherapy, deep tissue massage, facials, and body scrubs.',
   };
 
   return (
     <>
       <Seo
-        title="Kalyani Spa — Best Luxury Spa & Wellness Centre in Latur, Maharashtra"
-        description="Discover Kalyani Spa in Latur, Maharashtra — a serene luxury spa and massage centre for full body massage, aromatherapy, Swedish massage, deep tissue therapy, body scrubs, and facials."
+        title="Kalyani Spa Ballari — Luxury Spa & Massage Centre in Ballari, Karnataka"
+        description="Discover Kalyani Spa Massage Centre on Infantry Road, Ballari — a serene luxury spa and wellness centre for full body massage, aromatherapy, Swedish massage, deep tissue therapy, body scrubs, and facials."
         canonicalPath="/"
         structuredData={homeStructuredData}
       />
@@ -69,7 +69,7 @@ export function HomePage() {
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Editorial Copy */}
             <div className="animate-fade-up lg:col-span-6">
-              <p className="eyebrow">Luxury Spa in Latur</p>
+              <p className="eyebrow">Luxury Spa in Ballari</p>
               <h1 className="mt-5 font-serif text-5xl font-light leading-[1.05] tracking-tight text-stone-ink sm:text-6xl lg:text-[66px]">
                 A serene sanctuary for <em className="text-champagne-600">body</em>, mind &amp;
                 renewal.
@@ -109,7 +109,7 @@ export function HomePage() {
                 <div className="aspect-[4/3]">
                   <img
                     src="/images/luxury-spa-interior-ballari.webp"
-                    alt="Arched-window twin massage suite with warm wall sconces and robes at Kalyani Spa in Latur, Maharashtra"
+                    alt="Arched-window twin massage suite with warm wall sconces and robes at Kalyani Spa in Ballari, Karnataka"
                     fetchPriority="high"
                     className="h-full w-full animate-slow-scale object-cover"
                   />
@@ -139,7 +139,7 @@ export function HomePage() {
                   <div className="aspect-[4/3]">
                     <img
                       src="/images/rose-petal-wellness-decor-ballari.webp"
-                      alt="Two brass urli bowls with fresh rose petals beside greenery and river pebbles at Kalyani Spa Latur"
+                      alt="Two brass urli bowls with fresh rose petals beside greenery and river pebbles at Kalyani Spa Ballari"
                       loading="lazy"
                       decoding="async"
                       className="h-full w-full object-cover"
@@ -152,7 +152,7 @@ export function HomePage() {
             <div className="lg:col-span-7">
               <p className="eyebrow">Welcome to Kalyani Spa</p>
               <h2 className="mt-4 font-serif text-4xl leading-tight text-stone-ink sm:text-5xl">
-                Latur’s calm retreat for <em className="text-champagne-600">unhurried</em> wellness
+                Ballari’s calm retreat for <em className="text-champagne-600">unhurried</em> wellness
               </h2>
               <p className="mt-5 font-serif text-xl leading-relaxed text-stone-body">
                 Created for guests who appreciate peaceful surroundings, attentive hygiene, and
@@ -161,7 +161,7 @@ export function HomePage() {
               </p>
               <p className="mt-4 text-sm leading-relaxed text-stone-muted sm:text-[15px]">
                 Whether you are seeking relief from a demanding week with deep tissue bodywork, a
-                classic Swedish or full body massage in Latur, or a soothing facial ritual, every
+                classic Swedish or full body massage in Ballari, or a soothing facial ritual, every
                 session is paced around your comfort and stillness.
               </p>
 
@@ -317,7 +317,7 @@ export function HomePage() {
       {/* 6. CUSTOMER TESTIMONIALS */}
       <TestimonialsSection />
 
-      {/* 7. LOCATION (Latur, Maharashtra — zero fake map pins or old address) */}
+      {/* 7. FIND KALYANI SPA IN BALLARI (Google Maps) */}
       <LocationSection />
 
       {/* 8. STRONG APPOINTMENT BOOKING CTA */}

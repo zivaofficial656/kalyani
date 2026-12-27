@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kalyanispa.in/sitemap.xml
+Sitemap: https://www.kalyani.website/sitemap.xml

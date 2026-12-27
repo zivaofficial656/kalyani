@@ -1,5 +1,5 @@
 import { useSearchParams } from 'react-router-dom';
-import { MapPin, Phone, MessageCircle, Mail, Clock } from 'lucide-react';
+import { MapPin, Navigation, Phone, MessageCircle, Mail, Clock } from 'lucide-react';
 import { Seo } from '../components/Seo';
 import { ContactForm } from '../components/ContactForm';
 import { WhatsAppButton, CallButton } from '../components/ContactButtons';
@@ -14,15 +14,15 @@ export function ContactPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
-    name: 'Contact Kalyani Spa Latur',
+    name: 'Contact Kalyani Spa Massage Centre Ballari',
     url: `${siteConfig.siteUrl}/contact`,
   };
 
   return (
     <>
       <Seo
-        title="Contact Kalyani Spa Latur | Call, WhatsApp & Appointment Enquiry"
-        description="Contact Kalyani Spa in Latur, Maharashtra, India. Call +91 84348 45905 or message on WhatsApp for spa service details, directions, and booking availability."
+        title="Contact Kalyani Spa Ballari | Location, Directions & Booking Enquiry"
+        description="Visit Kalyani Spa Massage Centre at 1st Floor, BHR Complex, Infantry Road, Beside Hotel Abhiruchi, Housing Board Colony, Indira Nagar, Ballari, Karnataka 583104. Call +91 84348 45905 or book via WhatsApp."
         canonicalPath="/contact"
         structuredData={structuredData}
       />
@@ -34,11 +34,11 @@ export function ContactPage() {
               Contact Kalyani Spa
             </p>
             <h1 className="mt-5 font-serif text-5xl font-light leading-tight text-stone-ink sm:text-6xl">
-              Connect with us in <em className="text-champagne-600">Latur</em>
+              Find <em className="text-champagne-600">Kalyani Spa</em> in Ballari
             </h1>
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-stone-muted sm:text-base">
-              Call or message us on WhatsApp for appointment availability, treatment details,
-              pricing, and directions to our sanctuary in {siteConfig.location.formatted}.
+              Call or message us on WhatsApp for appointment availability, treatment details, and
+              directions to {siteConfig.officialName} in {siteConfig.location.short}.
             </p>
           </div>
         </div>
@@ -50,7 +50,7 @@ export function ContactPage() {
             {/* Contact Info Column */}
             <div className="lg:col-span-5">
               <h2 className="font-serif text-3xl text-stone-ink sm:text-4xl">
-                Location &amp; Direct Contact
+                {siteConfig.officialName}
               </h2>
 
               <div className="mt-7 space-y-5 rounded-2xl border border-champagne-200/80 bg-ivory p-6 sm:p-7">
@@ -60,13 +60,10 @@ export function ContactPage() {
                   </div>
                   <address className="not-italic">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-champagne-700">
-                      Location
+                      Full Address
                     </p>
                     <p className="mt-1 text-sm leading-relaxed text-stone-ink">
                       {siteConfig.location.formatted}
-                    </p>
-                    <p className="mt-1 text-xs text-stone-muted">
-                      Please call or WhatsApp for exact directions before visiting.
                     </p>
                   </address>
                 </div>
@@ -144,8 +141,17 @@ export function ContactPage() {
               </div>
 
               <div className="mt-6 flex flex-wrap gap-3">
-                <WhatsAppButton label="WhatsApp Booking" size="lg" />
-                <CallButton label="Call Now" size="lg" variant="gold" />
+                <a
+                  href={siteConfig.maps.directionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-ivory-outline"
+                >
+                  <Navigation className="h-4 w-4" aria-hidden="true" />
+                  Get Directions
+                </a>
+                <CallButton label="Call Now" size="md" variant="gold" />
+                <WhatsAppButton label="WhatsApp Booking" size="md" />
               </div>
             </div>
 
@@ -159,6 +165,39 @@ export function ContactPage() {
                 on WhatsApp.
               </p>
               <ContactForm preselectedService={preselectedService} />
+            </div>
+          </div>
+
+          {/* Embedded Google Maps Location */}
+          <div className="mt-16">
+            <h2 className="mb-5 font-serif text-3xl text-stone-ink sm:text-4xl">
+              Find Kalyani Spa in Ballari
+            </h2>
+            <div className="overflow-hidden rounded-3xl border border-champagne-200 bg-ivory shadow-card">
+              <div className="aspect-[16/9] max-h-[480px] w-full overflow-hidden">
+                <iframe
+                  title="Kalyani Spa Massage Centre, Ballari, Karnataka on Google Maps"
+                  src={siteConfig.maps.embedUrl}
+                  width="600"
+                  height="450"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  className="h-full w-full border-0"
+                />
+              </div>
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-stone-line px-6 py-3.5 text-xs text-stone-muted">
+                <span>{siteConfig.location.formatted}</span>
+                <a
+                  href={siteConfig.maps.directionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold uppercase tracking-[0.12em] text-champagne-700 transition hover:text-stone-ink"
+                >
+                  Get Directions
+                </a>
+              </div>
             </div>
           </div>
         </div>

@@ -1,11 +1,8 @@
 /**
  * Kalyani Spa — Central Configurable Business Profile
  * ---------------------------------------------------
- * Single source of truth for phone, WhatsApp, location, and optional
- * verified business details (email, opening hours, testimonials).
- *
- * Phone / WhatsApp configured to the official business number: 8434845905
- * Location: Latur, Maharashtra, India
+ * Single source of truth for business name, official Ballari address,
+ * Google Maps embed & directions links, phone, WhatsApp, and SEO domain.
  */
 
 export interface Testimonial {
@@ -19,17 +16,38 @@ export interface Testimonial {
 
 export const siteConfig = {
   businessName: 'Kalyani Spa',
+  officialName: 'Kalyani Spa Massage Centre',
   tagline: 'Relax • Rejuvenate • Renew',
   logoSrc: '/images/kalyani-spa-lotus-logo.png',
   logoAlt: 'Kalyani Spa official lotus logo',
-  siteUrl: 'https://kalyanispa.in', // Update with your live custom domain
+  siteUrl: 'https://www.kalyani.website',
 
   location: {
-    city: 'Latur',
-    state: 'Maharashtra',
+    street: 'Infantry Road',
+    building: '1st Floor, BHR Complex',
+    landmark: 'Beside Hotel Abhiruchi, Above Biba',
+    area: 'Housing Board Colony, Indira Nagar',
+    city: 'Ballari',
+    state: 'Karnataka',
+    postalCode: '583104',
     country: 'India',
-    formatted: 'Latur, Maharashtra, India',
-    short: 'Latur, Maharashtra',
+    countryCode: 'IN',
+    formatted:
+      '1st Floor, BHR Complex, Infantry Road, Beside Hotel Abhiruchi, Housing Board Colony, Indira Nagar, Ballari, Karnataka 583104, India',
+    schemaStreetAddress:
+      '1st Floor, BHR Complex, Infantry Road, Beside Hotel Abhiruchi, Above Biba, Housing Board Colony, Indira Nagar',
+    short: 'Ballari, Karnataka',
+    geo: {
+      latitude: 15.153711,
+      longitude: 76.9064639,
+    },
+  },
+
+  maps: {
+    embedUrl:
+      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3851.084361558151!2d76.90646389999999!3d15.153711000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb713980c798785%3A0xa3fc21767ce51064!2sKalyani%20Spa%20Massage%20Centre%2C%20Ballari%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1798254701245!5m2!1sen!2sin',
+    directionsUrl:
+      'https://www.google.com/maps/search/?api=1&query=Kalyani+Spa+Massage+Centre+Ballari+Karnataka',
   },
 
   whatsappDefaultMessage:
@@ -43,14 +61,7 @@ export const siteConfig = {
     openingHours: '', // Add verified business hours here when ready
   },
 
-  /**
-   * Optional Google Business Profile review link — leave empty until confirmed.
-   */
   googleReviewUrl: '',
-
-  /**
-   * Verified Customer Testimonials — add only genuine guest reviews here.
-   */
   testimonials: [] as Testimonial[],
 
   buildWhatsAppUrl(message?: string): string {
@@ -66,10 +77,10 @@ export const siteConfig = {
 };
 
 export const localSeoKeywords = [
-  'Best Spa in Latur',
-  'Spa in Latur',
-  'Massage Centre in Latur',
-  'Body Massage in Latur',
-  'Luxury Spa in Latur',
-  'Wellness Centre in Latur',
+  'Kalyani Spa Ballari',
+  'Spa in Ballari',
+  'Massage Centre in Ballari',
+  'Spa Massage Centre Ballari',
+  'Wellness Centre in Ballari',
+  'Luxury Spa in Ballari',
 ];

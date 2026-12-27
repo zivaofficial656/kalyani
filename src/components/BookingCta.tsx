@@ -16,7 +16,7 @@ export function BookingCta() {
               Reserve Your Visit
             </p>
             <h2 className="mt-4 font-serif text-4xl leading-tight text-stone-ink sm:text-5xl">
-              Step into calm at <em className="text-champagne-600">Kalyani Spa</em>, Latur
+              Step into calm at <em className="text-champagne-600">Kalyani Spa</em>, Ballari
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-stone-body sm:text-base">
               Looking for restorative body massage, aromatherapy, facials, or a peaceful wellness

@@ -23,13 +23,13 @@ export function ServicesPage() {
   return (
     <>
       <Seo
-        title="Spa Services & Massage Treatments in Latur | Kalyani Spa"
-        description="Explore full body massage, aromatherapy, Swedish massage, deep tissue massage, Thai & foot spa, body scrub, facial treatment, couple spa, and relaxation therapy at Kalyani Spa in Latur, Maharashtra."
+        title="Spa Services & Massage Treatments in Ballari | Kalyani Spa"
+        description="Explore full body massage, aromatherapy, Swedish massage, deep tissue massage, Thai & foot spa, body scrub, facial treatment, couple spa, and relaxation therapy at Kalyani Spa Massage Centre in Ballari, Karnataka."
         canonicalPath="/services"
         structuredData={{
           '@context': 'https://schema.org',
           '@type': 'ItemList',
-          name: 'Kalyani Spa Services in Latur',
+          name: 'Kalyani Spa Services in Ballari',
           itemListElement: spaServices.map((service, index) => ({
             '@type': 'ListItem',
             position: index + 1,
@@ -43,7 +43,7 @@ export function ServicesPage() {
         <div className="container-luxury">
           <div className="mx-auto max-w-3xl text-center">
             <p className="eyebrow justify-center after:inline-block after:h-px after:w-6 after:bg-champagne-400">
-              Spa Services in Latur
+              Spa Services in Ballari
             </p>
             <h1 className="mt-5 font-serif text-5xl font-light leading-tight text-stone-ink sm:text-6xl">
               Curated <em className="text-champagne-600">wellness</em> &amp; massage treatments
@@ -92,7 +92,7 @@ export function ServicesPage() {
 
           <p className="mx-auto mt-12 max-w-2xl text-center text-xs leading-relaxed text-stone-muted">
             Looking for a tailored combination of massage, body scrub, or facial care? Call or
-            message Kalyani Spa on WhatsApp and our team in Latur will gladly assist you.
+            message Kalyani Spa on WhatsApp and our team in Ballari will gladly assist you.
           </p>
         </div>
       </section>

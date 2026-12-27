@@ -111,6 +111,15 @@ export function Footer() {
                 </div>
               )}
 
+              <a
+                href={siteConfig.maps.directionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-[0.14em] text-champagne-700 transition hover:text-stone-ink"
+              >
+                Get Directions →
+              </a>
+
               <div className="flex flex-wrap gap-2.5 pt-2">
                 <WhatsAppButton label="WhatsApp" size="sm" />
                 <CallButton label="Call Now" size="sm" variant="gold" />
